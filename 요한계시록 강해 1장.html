@@ -61,7 +61,7 @@ ul{margin:1.2em 0;padding-left:1.3em}li{margin:.3em 0}ul li::marker{color:var(--
 table{width:100%;border-collapse:collapse;font-size:.96em;line-height:1.7}
 th{background:var(--sap);color:#fff;font:700 .95rem/1.5 "Noto Sans KR",sans-serif;text-align:left;padding:.8em 1em;white-space:nowrap}
 td{padding:.75em 1em;border-top:1px solid var(--line)}td:first-child{font-weight:700}tbody tr:nth-child(even){background:#F3F6FB}
-.js .verse.rv{clip-path:inset(0 100% 0 0)}.js .verse.rv.in{clip-path:inset(0);transition:clip-path 1.2s cubic-bezier(.3,.6,.2,1)}
+.js .verse.rv{opacity:0;transform:translateX(-18px)}.js .verse.rv.in{opacity:1;transform:none;transition:opacity .9s,transform .9s cubic-bezier(.3,.6,.2,1)}
 .js .flow li.rv,.js .tw.rv{opacity:0;transform:translateY(16px)}.js .flow li.rv.in,.js .tw.rv.in{opacity:1;transform:none;transition:opacity .7s,transform .7s}
 #bar{position:fixed;z-index:50;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--gold-l),var(--gold));box-shadow:0 0 12px rgba(240,190,60,.9);transform:scaleX(var(--p,0));transform-origin:left}
 #tb{position:fixed;z-index:60;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));padding:12px 20px;border:2px solid var(--gold);border-radius:999px;background:var(--ink);color:#fff;font:700 .95rem/1 "Noto Sans KR",sans-serif;cursor:pointer}
@@ -82,7 +82,7 @@ td{padding:.75em 1em;border-top:1px solid var(--line)}td:first-child{font-weight
 @keyframes twinkle{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.55;transform:scale(.82)}}
 @keyframes cue{0%{opacity:0;transform:translateY(-8px)}50%{opacity:1}100%{opacity:0;transform:translateY(8px)}}
 @media (max-width:560px){.hero{padding-top:9vh}.flow li{padding-left:54px}.flow li::before{width:36px;height:36px}.flow li::after{left:17px;top:42px}.verse{padding:1em 1em 1em 1.1em}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .verse.rv{clip-path:none}.js .flow li.rv,.js .tw.rv{opacity:1;transform:none}.js .part:not(.in) .fl,.js .part:not(.in) .gl,.js .part:not(.in) .st,.js .part:not(.in) .lamp{opacity:1}.vl,.vr{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .verse.rv{opacity:1;transform:none}.js .flow li.rv,.js .tw.rv{opacity:1;transform:none}.js .part:not(.in) .fl,.js .part:not(.in) .gl,.js .part:not(.in) .st,.js .part:not(.in) .lamp{opacity:1}.vl,.vr{display:none}}
 strong{font-weight:700}
 .part.mid{padding:clamp(56px,10vw,100px) 22px clamp(48px,8vw,80px);background:linear-gradient(180deg,#F1F5FB,#FFF9E6)}
 .part.mid .pt{font-size:clamp(1.5rem,4.2vw,2.5rem)}
@@ -1042,7 +1042,9 @@ function prog(){var m=de.scrollHeight-innerHeight,p=m>0?Math.min(1,scrollY/m):0;
 addEventListener('scroll',prog,{passive:true});addEventListener('resize',prog);prog();
 var els=document.querySelectorAll('.rv');
 if(rm||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')})}
-else{var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15,rootMargin:'0px 0px -6% 0px'});els.forEach(function(e){io.observe(e)})}
+else{var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:0,rootMargin:'0px 0px -4% 0px'});els.forEach(function(e){io.observe(e)})}
+setTimeout(function(){els.forEach(function(e){var r=e.getBoundingClientRect();if(r.top<innerHeight)e.classList.add('in')})},1200);
+addEventListener('load',function(){els.forEach(function(e){var r=e.getBoundingClientRect();if(r.top<innerHeight)e.classList.add('in')})});
 var tb=document.getElementById('tb'),tp=document.getElementById('tp');
 function setOpen(o){tp.classList.toggle('open',o);tb.setAttribute('aria-expanded',o?'true':'false')}
 tb.addEventListener('click',function(){setOpen(!tp.classList.contains('open'))});
