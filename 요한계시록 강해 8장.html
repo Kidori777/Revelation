@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>요한계시록 8장 강해 — 일곱째 봉인과 일곱 나팔</title>
+<meta name="description" content="일곱째 봉인과 일곱 나팔 — 성도들의 기도가 하나님의 경륜을 움직이고, 하나님의 심판을 통해 왕국의 길을 여심">
+<meta property="og:type" content="article">
+<meta property="og:title" content="요한계시록 8장 강해 — 일곱째 봉인과 일곱 나팔">
+<meta property="og:description" content="성도들의 기도가 하나님의 경륜을 움직이고, 하나님의 심판을 통해 왕국의 길을 여심">
+<meta property="og:image" content="요한계시록%20강해%208장.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#fbfaf6; --ink:#14110a; --ink2:#2b261b;
+  --heaven:#e8eef8; --heaven2:#f4f6fb;
+  --gold:#9a6a0c; --gold2:#d4a21e; --goldbg:#fbf3da;
+  --ember:#a63a16; --emberbg:#fbece4;
+  --indigo:#1f2d63; --indigobg:#eaedf8;
+  --line:#d9d2bd;
+  --serif:'Noto Serif KR','Nanum Myeongjo',serif; --sans:'Noto Sans KR',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:2;font-style:normal;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+em,i{font-style:normal}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--indigo),var(--gold2),var(--ember));z-index:50}
+
+/* HERO */
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;padding:0 24px 64px;overflow:hidden;background:linear-gradient(180deg,#dfe7f5 0%,#eef2fa 38%,#f8f2de 78%,#f6e9c4 100%)}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.censer{position:relative;width:150px;margin:0 auto 34px;z-index:2;animation:sway 7s ease-in-out infinite;transform-origin:50% 0}
+@keyframes sway{0%,100%{transform:rotate(-1.4deg)}50%{transform:rotate(1.4deg)}}
+.hero .txt{position:relative;z-index:2;max-width:820px;opacity:0;animation:rise 2.4s ease 2.2s forwards}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hero .quiet{font-family:var(--sans);font-size:15px;color:var(--indigo);letter-spacing:.08em;margin-bottom:14px}
+.hero h1{font-weight:900;font-size:clamp(40px,8vw,84px);line-height:1.15;color:var(--ink);letter-spacing:-.01em}
+.hero .sub{margin-top:22px;font-size:clamp(17px,2.4vw,22px);line-height:1.75;color:var(--ink2);font-weight:400}
+.hero .scrollcue{position:relative;z-index:2;margin-top:34px;font-family:var(--sans);font-size:13px;color:var(--gold);opacity:0;animation:rise 1.6s ease 4s forwards}
+
+/* LAYOUT */
+.wrap{max-width:720px;margin:0 auto;padding:0 22px}
+section{padding:84px 0}
+.band-heaven{background:var(--heaven2)}
+.band-gold{background:var(--goldbg)}
+.band-ember{background:var(--emberbg)}
+.band-indigo{background:var(--indigobg)}
+p{margin:0 0 1.15em}
+.lead p:first-child{font-size:1.08em}
+
+/* HEADINGS */
+.sec{font-family:var(--serif);font-weight:900;font-size:clamp(26px,4.4vw,38px);line-height:1.45;margin-bottom:10px;padding-top:6px;border-top:4px solid var(--gold2)}
+.sec .rn{display:block;font-family:var(--sans);font-weight:700;font-size:16px;color:var(--gold);margin:14px 0 4px}
+.band-heaven .sec{border-color:var(--indigo)} .band-heaven .sec .rn{color:var(--indigo)}
+.band-ember .sec{border-color:var(--ember)} .band-ember .sec .rn{color:var(--ember)}
+.band-indigo .sec{border-color:var(--indigo)} .band-indigo .sec .rn{color:var(--indigo)}
+.refline{font-family:var(--sans);font-weight:500;font-size:15px;color:var(--gold);margin-bottom:34px}
+.band-heaven .refline,.band-indigo .refline{color:var(--indigo)} .band-ember .refline{color:var(--ember)}
+h3{font-weight:900;font-size:clamp(21px,3.2vw,26px);line-height:1.5;margin:56px 0 12px}
+h3.n{padding-left:14px;border-left:5px solid var(--gold2)}
+.band-heaven h3.n,.band-indigo h3.n{border-color:var(--indigo)} .band-ember h3.n{border-color:var(--ember)}
+.ref{display:inline-block;font-family:var(--sans);font-weight:700;font-size:14px;color:#fff;background:var(--gold);padding:2px 12px;margin:2px 0 12px}
+.band-heaven .ref,.band-indigo .ref{background:var(--indigo)} .band-ember .ref{background:var(--ember)}
+.q{margin:0 0 1.3em;padding:18px 22px;background:#fff;border-left:4px solid var(--gold2);font-weight:600;line-height:1.95;box-shadow:0 1px 0 rgba(0,0,0,.05)}
+.band-heaven .q,.band-indigo .q{border-color:var(--indigo)} .band-ember .q{border-color:var(--ember)}
+.say{padding:6px 0 6px 20px;border-left:2px solid var(--line);color:var(--ink2);margin-bottom:.6em}
+.key{margin:1.6em 0;padding:22px 24px;background:var(--ink);color:#fff;font-weight:600;line-height:1.9}
+.key p:last-child{margin:0}
+.key p{margin-bottom:.8em}
+
+/* SEAL & TRUMPET FLOW */
+.flow{padding:70px 0 20px}
+.flow h2{font-weight:900;font-size:22px;text-align:center;margin-bottom:8px}
+.flow .cap{font-family:var(--sans);font-size:14px;text-align:center;color:var(--ink2);margin-bottom:30px}
+.seals{display:flex;justify-content:center;gap:clamp(6px,1.6vw,14px);flex-wrap:nowrap}
+.seal{width:clamp(34px,8vw,52px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d9b45a,#8d6a1c 70%);position:relative;opacity:.45}
+.seal::after{content:"";position:absolute;left:50%;top:8%;height:84%;width:2px;background:var(--paper);transform:translateX(-50%) rotate(24deg)}
+.seal.open{opacity:1;background:radial-gradient(circle at 50% 50%,#fff6cf,#f0c33c 55%,#b8860b);box-shadow:0 0 0 6px rgba(212,162,30,.25),0 0 40px 10px rgba(240,195,60,.55);animation:glow 4.5s ease-in-out infinite}
+.seal.open::after{display:none}
+@keyframes glow{0%,100%{box-shadow:0 0 0 6px rgba(212,162,30,.2),0 0 26px 6px rgba(240,195,60,.4)}50%{box-shadow:0 0 0 10px rgba(212,162,30,.28),0 0 54px 16px rgba(240,195,60,.65)}}
+.arrow{width:2px;height:46px;background:linear-gradient(var(--gold2),var(--ember));margin:12px auto}
+.horns{display:grid;grid-template-columns:repeat(7,1fr);gap:clamp(4px,1.4vw,12px);max-width:640px;margin:0 auto}
+.horn{text-align:center;font-family:var(--sans);font-size:clamp(11px,2.4vw,13px);line-height:1.45;color:var(--ink2)}
+.horn i{display:block;height:clamp(24px,5vw,34px);margin:0 auto 8px;width:100%;background:var(--ember);clip-path:polygon(0 38%,66% 22%,100% 0,100% 100%,66% 78%,0 62%)}
+.horn.w i{background:var(--ink)}
+.horn b{display:block;font-weight:700;color:var(--ink)}
+
+/* TRUMPET CARDS */
+.four{display:grid;gap:0;margin:1.6em 0;border:1px solid var(--ember)}
+.four div{padding:16px 22px;border-bottom:1px solid var(--ember);background:#fff}
+.four div:last-child{border-bottom:0}
+.four h4{font-family:var(--serif);font-weight:900;font-size:18px;color:var(--ember);margin-bottom:2px}
+.four p{margin:0;line-height:1.8}
+.four p+p{font-family:var(--sans);font-size:15px;color:var(--ink2);margin-top:2px}
+.woe{width:100%;border-collapse:collapse;margin:1.4em 0;font-family:var(--sans);font-size:16px;background:#fff}
+.woe th,.woe td{border:1px solid var(--ember);padding:11px 14px;text-align:left}
+.woe th{background:var(--ember);color:#fff;font-weight:700}
+
+/* LISTS */
+.steps{list-style:none;margin:1.4em 0;counter-reset:s}
+.steps li{position:relative;padding:4px 0 18px 58px;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:0;top:4px;width:38px;height:38px;border-radius:50%;background:var(--gold);color:#fff;font-family:var(--sans);font-weight:700;display:grid;place-items:center;font-size:16px}
+.steps li::after{content:"";position:absolute;left:18px;top:46px;bottom:2px;width:2px;background:var(--gold2);opacity:.5}
+.steps li:last-child::after{display:none}
+.steps b{display:block;font-weight:900;font-size:1.04em}
+.steps span{display:block;font-size:.95em;color:var(--ink2);line-height:1.85}
+
+/* END */
+.finale{background:linear-gradient(180deg,#fbf3da,#fff8e2 50%,#fffdf5);text-align:center}
+.finale .wrap{text-align:left}
+.finale .ask{font-weight:900;font-size:clamp(22px,3.6vw,30px);line-height:1.6;margin:0 0 1em}
+.pray{margin:1.6em 0;padding:22px 24px;border:2px solid var(--gold2);background:#fff;font-weight:600}
+.note{font-family:var(--sans);font-size:14px;line-height:1.85;color:var(--ink2);padding:30px 0 80px}
+.note a{color:var(--indigo)}
+
+.rv{opacity:0;transform:translateY(16px);transition:opacity .9s ease,transform .9s ease}
+.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.censer,.seal.open{animation:none}.hero .txt,.hero .scrollcue{animation:none;opacity:1}.rv{opacity:1;transform:none;transition:none}}
+@media (max-width:560px){body{font-size:17px}section{padding:64px 0}.q{padding:16px 16px}.key{padding:18px}}
+:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+
+<header class="hero">
+  <canvas id="smoke" aria-hidden="true"></canvas>
+  <svg class="censer" viewBox="0 0 200 270" role="img" aria-label="금향로">
+    <defs>
+      <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dc86"/><stop offset=".5" stop-color="#c8921a"/><stop offset="1" stop-color="#7d5509"/></linearGradient>
+      <radialGradient id="g2" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#fff2b0"/><stop offset="1" stop-color="#e8a820" stop-opacity="0"/></radialGradient>
+    </defs>
+    <circle cx="100" cy="150" r="90" fill="url(#g2)"/>
+    <path d="M100 0V70M100 70L52 120M100 70L148 120M100 70L100 112" stroke="#8d6a1c" stroke-width="2.4" fill="none"/>
+    <ellipse cx="100" cy="122" rx="52" ry="12" fill="url(#g1)"/>
+    <path d="M48 122C48 190 76 220 100 220C124 220 152 190 152 122Z" fill="url(#g1)"/>
+    <path d="M60 140C70 190 84 206 100 208" stroke="#fff4bd" stroke-width="3" fill="none" opacity=".7"/>
+    <rect x="80" y="218" width="40" height="8" rx="2" fill="#8d6a1c"/>
+    <rect x="68" y="226" width="64" height="10" rx="3" fill="url(#g1)"/>
+    <ellipse cx="100" cy="122" rx="40" ry="7" fill="#c9511f"/>
+    <ellipse cx="100" cy="121" rx="26" ry="4" fill="#ffc15a"/>
+  </svg>
+  <div class="txt">
+    <p class="quiet">하늘이 반 시간쯤 고요하였습니다</p>
+    <h1>요한계시록 8장 강해</h1>
+    <p class="sub">일곱째 봉인과 일곱 나팔 — 성도들의 기도가 하나님의 경륜을 움직이고, 하나님의 심판을 통해 왕국의 길을 여심</p>
+  </div>
+  <div class="scrollcue">아래로 내려가 보십시오</div>
+</header>
+
+<section class="lead" style="padding-bottom:30px">
+<div class="wrap">
+<p>요한계시록 8장에 이르렀습니다.</p>
+<p>우리는 지금까지 요한계시록을 살펴보면서 한 가지 중요한 사실을 발견했습니다. 요한계시록은 단순히 세상의 마지막에 일어날 무서운 재앙들을 기록한 책이 아닙니다. 이 책은 하나님께서 영원 전부터 계획하신 경륜을 어떻게 완성하시는가를 보여 주는 성경의 최종적인 계시입니다.</p>
+<p>창세기에서 하나님은 사람을 창조하시고, 사람에게 생명나무를 주셨습니다. 하나님께서 사람을 창조하신 목적은 단순히 사람이 땅에서 행복하게 살도록 하시는 것이 아니었습니다. 하나님은 자신의 생명과 본성을 사람 안에 분배하시고, 사람을 통하여 자신을 표현하시며, 마침내 하나님과 사람이 하나로 연합하여 영원히 거하는 거처를 얻기 원하셨습니다.</p>
+<p>그런데 창세기 3장에서 죄가 들어왔고, 사탄은 사람을 하나님에게서 멀어지게 했습니다. 그 이후 성경 전체는 하나님께서 어떻게 사람을 다시 얻으시고, 그분의 생명으로 사람을 변화시키시며, 그리스도를 중심으로 한 몸인 교회를 건축하시는지를 보여 줍니다.</p>
+<p>복음서에서는 하나님께서 사람이 되신 그리스도를 보여 주고, 사도행전과 서신서에서는 그리스도께서 생명 주시는 영이 되시어 믿는 이들 안으로 들어오시고, 그들을 한 몸으로 건축하시는 과정을 보여 줍니다.</p>
+<p>그리고 요한계시록에서는 그 모든 과정의 최종적인 완성을 보여 줍니다.</p>
+<p>하나님께서 원하시는 것은 단지 악한 세상을 심판하시는 것이 아니라, 사탄의 방해를 완전히 제거하시고 그리스도의 풍성이 충만하게 나타나는 한 성을 얻으시는 것입니다. 그 성이 바로 새 예루살렘입니다.</p>
+<p>그러므로 우리는 요한계시록 8장의 심판을 읽을 때에도 단지 재앙의 무서움에 머물러서는 안 됩니다. 그 심판을 통하여 하나님께서 무엇을 이루시려는지 보아야 합니다.</p>
+<p>8장에는 크게 두 가지 장면이 나타납니다.</p>
+<p>첫째는 성도들의 기도가 하나님 앞에 올라가는 장면입니다(8:1-5).</p>
+<p>둘째는 일곱 천사가 나팔을 불면서 하나님의 심판을 집행하는 장면입니다(8:6-13).</p>
+<p>이 두 장면은 서로 떨어져 있지 않습니다. 성도들의 기도와 하나님의 행정이 연결되어 있습니다. 하나님은 자신의 뜻을 이루시기 위해 성도들의 기도를 사용하시며, 하늘에서 이루어진 그분의 뜻을 땅 위에서 집행하십니다.</p>
+<p>이것이 8장을 이해하는 중요한 열쇠입니다.</p>
+</div>
+
+<div class="wrap flow" aria-label="일곱째 봉인에서 일곱 나팔로">
+  <div class="seals" role="img" aria-label="일곱 봉인 가운데 일곱째 봉인이 열림">
+    <span class="seal"></span><span class="seal"></span><span class="seal"></span><span class="seal"></span><span class="seal"></span><span class="seal"></span><span class="seal open"></span>
+  </div>
+  <div class="arrow"></div>
+  <div class="horns" role="img" aria-label="일곱 나팔">
+    <div class="horn"><i></i><b>첫째</b>땅</div>
+    <div class="horn"><i></i><b>둘째</b>바다</div>
+    <div class="horn"><i></i><b>셋째</b>강들과 샘물</div>
+    <div class="horn"><i></i><b>넷째</b>해와 달과 별들</div>
+    <div class="horn w"><i></i><b>다섯째</b>화</div>
+    <div class="horn w"><i></i><b>여섯째</b>화</div>
+    <div class="horn w"><i></i><b>일곱째</b>화</div>
+  </div>
+</div>
+</section>
+
+<!-- Ⅰ -->
+<section class="band-heaven">
+<div class="wrap">
+<h2 class="sec rv"><span class="rn">Ⅰ</span>일곱째 봉인 — 하늘이 반 시간쯤 고요함</h2>
+<p class="refline">요한계시록 8장 1-2절</p>
+
+<h3 class="n">1. 일곱째 봉인을 떼셨을 때, 왜 하늘이 고요해졌을까요?</h3>
+<span class="ref">요한계시록 8장 1절</span>
+<p class="q">어린양께서 일곱째 봉인을 떼셨을 때, 하늘이 반 시간쯤 고요하였습니다.</p>
+<p>우리는 앞선 6장에서 여섯 봉인이 열리는 장면을 보았습니다. 첫째 봉인에서는 흰색 말과 그 기수가 나타나 복음이 전파되었고, 이어서 전쟁과 기근과 죽음이 나타났습니다. 여섯째 봉인에서는 큰 지진과 하늘의 변화가 일어나면서 하나님의 진노의 날이 가까이 왔음을 보여 주었습니다.</p>
+<p>그리고 7장에서는 여섯째 봉인과 일곱째 봉인 사이에 삽입된 이상이 있었습니다. 하나님께서 땅에 있는 이스라엘 사람들 가운데 십사만 사천 명에게 도장을 찍으시고, 또 각 민족과 언어와 백성 가운데서 나온 큰 무리가 어린양의 피로 씻어진 옷을 입고 하나님 앞에 서 있는 모습을 보여 주셨습니다.</p>
+<p>이제 8장에 이르러 어린양께서 마지막 봉인을 떼십니다.</p>
+<p>그런데 놀랍게도 일곱째 봉인이 열리자 하늘은 큰 소리나 천둥으로 가득 차지 않았습니다. 오히려 반 시간쯤 고요해졌습니다.</p>
+<p>왜 그랬을까요?</p>
+<p>우리는 이 고요함을 단순히 아무 일도 일어나지 않는 시간으로 생각해서는 안 됩니다. 오히려 하나님의 심판이 집행되기 직전의 엄숙한 정적으로 이해할 수 있습니다.</p>
+<p>한 가지 예를 들어 보겠습니다.</p>
+<p>어떤 재판에서 판사가 최종 판결문을 읽으려고 합니다. 법정 안에 있던 사람들은 모두 말을 멈춥니다. 조금 전까지 웅성거리던 소리도 사라집니다. 모두가 판사의 입을 바라보며 다음에 선포될 판결을 기다립니다.</p>
+<p>그 고요함은 아무 일도 일어나지 않는다는 뜻이 아닙니다. 오히려 매우 중요한 일이 시작되기 직전이라는 뜻입니다.</p>
+<p>일곱째 봉인 앞의 하늘의 고요함도 이와 같이 하나님의 경륜을 집행하는 엄숙한 순간을 보여 줍니다.</p>
+<p>여기서 우리는 한 가지 더 깊은 사실을 보아야 합니다.</p>
+<p>요한계시록 5장에서 어린양이신 그리스도께서 두루마리를 받으셨습니다. 그 두루마리는 하나님의 경륜과 관련된 것이며, 오직 어린양만이 그 봉인을 뗄 자격이 있으셨습니다.</p>
+<p>이제 그리스도께서 마지막 봉인을 떼십니다.</p>
+<p>이것은 하나님의 경륜이 다음 단계로 진행된다는 의미입니다. 일곱째 봉인은 그 자체로 끝나는 것이 아니라 일곱 나팔을 이끌어 옵니다. 따라서 봉인과 나팔은 서로 분리된 사건이 아닙니다. 일곱째 봉인 안에 일곱 나팔이 포함되어 있으며, 일곱 나팔은 하나님의 경륜을 땅 위에서 집행하는 과정입니다.</p>
+<p>여기서 독자들이 꼭 기억해야 할 것이 있습니다.</p>
+<p>하나님은 역사를 우연에 맡기지 않으십니다. 세상이 혼란스러워 보이고 악이 승리하는 것처럼 보여도 하나님의 보좌는 흔들리지 않습니다. 역사의 마지막을 결정하시는 분은 세상의 권력자도 아니고 사탄도 아닙니다. 두루마리를 여시는 어린양 그리스도이십니다.</p>
+<p>요한계시록 8장 1절의 고요함은 하나님의 침묵이 아니라, 하나님의 주권적인 행정이 시작되는 엄숙한 순간입니다.</p>
+
+<h3 class="n">2. 일곱 천사와 일곱 나팔</h3>
+<span class="ref">요한계시록 8장 2절</span>
+<p class="q">내가 보니, 하나님 앞에 일곱 천사가 서 있고, 일곱 나팔이 그들에게 주어졌습니다.</p>
+<p>이제 요한은 하나님 앞에 서 있는 일곱 천사와 그들에게 주어진 일곱 나팔을 봅니다.</p>
+<p>성경에서 나팔은 여러 가지 의미로 사용됩니다. 사람들을 모으고, 중요한 일을 알리고, 전쟁을 선포하며, 하나님의 백성에게 어떤 행동을 취하도록 알리는 데 사용되었습니다.</p>
+<p>민수기 10장 1-10절을 보면 하나님께서 모세에게 은 나팔 두 개를 만들라고 명령하십니다. 이 나팔은 회중을 소집하고 진영을 이동하게 하며, 전쟁이 일어날 때에도 불었습니다.</p>
+<p>그러므로 나팔은 단순한 소리가 아니라 하나님의 뜻을 선포하고 그 뜻에 따라 어떤 일이 실행되도록 알리는 신호입니다.</p>
+<p>그렇다면 요한계시록 8장의 일곱 나팔은 무엇을 알리는 것일까요?</p>
+<p>그것은 하나님의 심판이 본격적으로 집행된다는 것을 알립니다.</p>
+<p>우리는 여기서 하나님의 심판을 단순히 분노의 표현으로만 보아서는 안 됩니다. 하나님께서 심판하시는 이유는 그분의 창조물을 파괴하는 악한 세력과 하나님을 대적하는 체계를 제거하시고, 그분의 왕국이 온전히 나타나도록 하시기 때문입니다.</p>
+<p>시편 2편 8-9절은 하나님께서 기름 부음 받은 이를 통하여 민족들을 다스리실 것을 말씀합니다. 요한계시록 11장 15절에서는 일곱째 나팔이 울릴 때 세상의 왕국이 우리 주님과 그분의 그리스도의 왕국이 되었다고 선포합니다.</p>
+<p>그러므로 8장의 나팔은 최종적인 왕국의 나타남을 향해 나아가는 하나님의 행정의 일부입니다.</p>
+<p>이제 우리는 그 나팔이 울리기 전에 일어나는 매우 중요한 장면을 살펴보아야 합니다.</p>
+</div>
+</section>
+
+<!-- Ⅱ -->
+<section class="band-gold">
+<div class="wrap">
+<h2 class="sec rv"><span class="rn">Ⅱ</span>일곱째 봉인 이후의 하늘의 광경 — 대제사장이신 그리스도께서 성도들의 기도를 하나님께 드리심</h2>
+<p class="refline">요한계시록 8장 3-5절</p>
+
+<p>이제 8장에서 가장 깊이 살펴보아야 할 장면이 나옵니다.</p>
+<p>일곱 천사가 나팔을 불기 전에 요한은 또 다른 천사를 봅니다. 그 천사는 금향로를 가지고 제단 곁에 서 있으며, 성도들의 기도를 하나님께 올려 드립니다.</p>
+<p>여기에는 우리가 반드시 보아야 할 영적인 비밀이 있습니다.</p>
+<p>하나님은 자신의 경륜을 이루시는 과정에서 성도들의 기도를 귀하게 여기시며, 그 기도를 자신의 행정을 수행하는 일과 연결하십니다.</p>
+<p>이것은 우리가 평소에 생각하는 기도의 의미보다 훨씬 깊습니다.</p>
+<p>우리는 기도할 때 대개 자신의 필요를 먼저 생각합니다.</p>
+<p class="say">"주님, 이 문제를 해결해 주십시오."</p>
+<p class="say">"우리 가정을 지켜 주십시오."</p>
+<p class="say">"건강하게 해 주시고, 어려움을 이기게 해 주십시오."</p>
+<p>물론 이러한 기도도 하나님 앞에 가져갈 수 있습니다. 그러나 성경이 보여 주는 기도의 가장 깊은 의미는 단지 우리가 원하는 것을 하나님께 얻어 내는 데 있지 않습니다.</p>
+<div class="key"><p>기도는 하나님께서 원하시는 것을 우리 안에 넣어 주시고, 그분의 뜻이 우리를 통하여 표현되도록 하는 것입니다.</p></div>
+
+<h3 class="n">1. 금향로를 가지고 제단 곁에 서신 다른 천사</h3>
+<span class="ref">요한계시록 8장 3절</span>
+<p class="q">다른 천사께서 오셔서, 금향로를 가지시고 제단 곁에 서셨습니다. 그분은 많은 향을 받으셨는데, 그것은 모든 성도들의 기도와 함께 그 향을 보좌 앞에 있는 금향단에 드리시기 위한 것이었습니다.</p>
+<p>여기서 먼저 눈여겨볼 표현은 '다른 천사'입니다.</p>
+<p>이 천사는 일반적인 천사들과 구별되어 묘사됩니다. 왜냐하면 이 천사는 금향로를 가지고 성도들의 기도를 하나님께 드리는 특별한 일을 수행하기 때문입니다.</p>
+<p>이 장면에서 이 천사가 누구인가 하는 문제는 중요합니다.</p>
+<p>요한계시록 8장 3-5절의 다른 천사는 제사장의 일을 수행하며 성도들의 기도를 하나님 앞에 드립니다. 그리스도께서 대제사장으로서 믿는 이들을 위해 중보하신다는 히브리서의 계시와 연결하여 이해할 수 있습니다. 다만 본문 자체는 그 천사를 직접 '예수 그리스도'라고 이름 붙이지 않으므로, 천사의 신분을 단정하기보다는 그리스도의 대제사장 직분과의 관계를 주의 깊게 살펴보아야 합니다.</p>
+<p>히브리서 7장 25절은 이렇게 말씀합니다.</p>
+<p class="q">그러므로 그분은 자신을 통하여 하나님께 나아오는 사람들을 철저히 구원하실 수 있으십니다. 왜냐하면 그분은 항상 살아 계셔서 그들을 위하여 중보기도를 하시기 때문입니다.</p>
+<p>이 말씀은 그리스도께서 지금도 우리를 위하여 중보하고 계신다는 것을 보여 줍니다.</p>
+<p>또한 로마서 8장 34절은 지금은 하나님 오른편에 계시며 또한 우리를 위하여 중보기도 하시는 분은 그리스도 예수님이십니다. 라고 말씀합니다.</p>
+<p>그렇다면 우리는 이 장면에서 무엇을 보아야 할까요?</p>
+<p>우리가 하나님께 기도할 수 있는 것은 우리의 기도가 완전하거나 우리의 마음이 언제나 깨끗하기 때문이 아닙니다. 우리에게는 하나님 앞에 나아갈 수 있는 길을 열어 주신 그리스도가 계십니다.</p>
+<p>우리는 그리스도의 구속을 통하여 하나님께 나아가고, 그리스도께서는 우리의 연약함 가운데서도 우리를 위해 중보하십니다.</p>
+<p>예를 들어 보겠습니다.</p>
+<p>어린아이가 아버지에게 편지를 썼다고 생각해 보십시오. 글씨도 서툴고 표현도 정확하지 않습니다. 자신의 마음을 제대로 전달하지 못할 수도 있습니다. 그러나 아버지는 그 편지를 받아 읽고 아이의 마음을 알아줍니다.</p>
+<p>우리가 드리는 기도에도 이와 같은 연약함이 있습니다. 말로 표현하지 못하는 탄식도 있고, 무엇을 구해야 할지 알지 못하는 순간도 있습니다. 그러나 하나님께 나아가는 길은 우리의 표현 능력에 달려 있지 않습니다. 우리를 위하여 중보하시는 그리스도께 달려 있습니다.</p>
+<p>로마서 8장 26절은 이와 같이 그 영도 우리의 연약함을 함께 짊어지심으로 우리를 도우십니다. 우리는 마땅히 무엇을 위하여 기도해야 할지 알지 못하지만, 그 영께서 말할 수 없는 탄식으로 우리를 위하여 직접 중보기도 하십니다. 라고 말씀합니다..</p>
+<p>여기에서 우리는 삼일 하나님의 풍성을 봅니다. 아들 그리스도께서 우리를 위하여 중보하시고, 그 영께서 우리의 연약함을 도우시며, 아버지 하나님께서 우리의 기도를 받으십니다.</p>
+<p>기도는 단지 인간의 종교적인 행위가 아닙니다. 삼일 하나님께서 사람 안에서 역사하시고, 사람을 통하여 그분의 뜻을 이루시는 교통입니다.</p>
+
+<h3 class="n">2. 금향단은 무엇을 의미할까요?</h3>
+<p>본문에는 두 가지 제단이 나타납니다.</p>
+<p>하나는 제단이고, 다른 하나는 보좌 앞에 있는 금향단입니다.</p>
+<p>성막의 구조를 살펴보면 이 두 제단의 의미를 더욱 쉽게 이해할 수 있습니다.</p>
+<p>성막 바깥뜰에는 번제단이 있었고, 성소 안에는 금향단이 있었습니다.</p>
+<p>번제단은 희생 제물을 드리는 곳이었습니다. 죄를 위한 제물이 드려지고 피가 흘려졌습니다. 이것은 그리스도께서 십자가에서 자신을 희생 제물로 드리신 것을 가리킵니다.</p>
+<p>반면 금향단은 하나님께 향을 드리는 곳이었습니다. 향은 하나님께 올라가는 향기로운 제물로서, 하나님께 드려지는 그리스도의 향기와 성도들의 기도를 생각하게 합니다.</p>
+<p>출애굽기 30장 1-10절을 읽어 보면 하나님께서 금향단을 만들도록 명령하셨습니다. 그리고 아론은 아침과 저녁에 그 위에 향을 피워야 했습니다.</p>
+<p>이것은 중요한 영적 원리를 보여 줍니다.</p>
+<p>십자가에서 이루어진 그리스도의 구속은 우리가 하나님께 나아갈 수 있는 근거이며, 금향단에서 올라가는 향은 하나님께 드려지는 향기로운 교통을 보여 줍니다.</p>
+<p>우리는 우리의 선한 행위나 의로움으로 하나님께 나아가는 것이 아닙니다. 오직 그리스도의 구속을 근거로 하나님께 나아갑니다.</p>
+<p>히브리서 10장 19-22절은 예수님의 피로 말미암아 우리가 지성소에 들어갈 담대함을 얻었으며, 진실한 마음으로 확신에 찬 믿음을 가지고 지성소로 나아갑시다. 라고 말씀합니다.</p>
+<p>그러므로 성도들의 기도가 금향단에 드려지는 장면은 하나님과 사람 사이에 열린 교통을 보여 줍니다.</p>
+<p>여기서 한 가지 더 생각해 보겠습니다.</p>
+<p>왜 성도들의 기도에 향을 더해야 할까요?</p>
+<p>우리의 기도에는 때때로 자기중심적인 요소가 섞여 있습니다. 하나님의 뜻보다 자신의 필요를 먼저 생각하고, 하나님의 왕국보다 자신의 문제를 더 중요하게 여길 때도 있습니다.</p>
+<p>그러나 하나님께서 원하시는 기도는 그리스도의 향기로 충만한 기도입니다. 그리스도의 마음과 뜻이 우리의 기도 안에 표현되는 것입니다.</p>
+<p>가장 좋은 기도는 하나님께 무엇을 더 달라고 요청하는 데서 끝나지 않습니다.</p>
+<p>"주님, 저의 뜻을 이루어 주십시오"에서 "주님, 주님의 뜻이 이루어지게 하십시오"로 나아가는 것입니다.</p>
+<p>마태복음 6장 10절에서 주님은 제자들에게 이렇게 기도하도록 가르치셨습니다.</p>
+<p class="q">왕국이 오게 하시며, 뜻이 하늘에서 이루어진 것같이 땅에서도 이루어지게 하십시오.</p>
+<p>이것이 하나님께서 원하시는 기도의 방향입니다.</p>
+
+<h3 class="n">3. 성도들의 기도와 향의 연기가 하나님 앞으로 올라감</h3>
+<span class="ref">요한계시록 8장 4절</span>
+<p class="q">향의 연기가 성도들의 기도와 함께 그 천사의 손에서 하나님 앞으로 올라갔고,</p>
+<p>이 장면은 얼마나 놀라운 장면입니까?</p>
+<p>땅에서는 성도들이 기도하고 있지만, 하늘에서는 그 기도가 향의 연기와 함께 하나님 앞으로 올라가고 있습니다.</p>
+<p>우리는 때때로 기도해도 아무런 변화가 없다고 느낍니다.</p>
+<p>기도했는데 상황은 그대로이고, 오랫동안 기도했는데 응답이 없는 것처럼 보이며, 심지어 악한 사람들이 더 잘되는 것처럼 보일 때도 있습니다.</p>
+<p>그러나 요한계시록 8장은 우리에게 하늘의 관점을 보여 줍니다.</p>
+<p>땅에서 드려진 성도들의 기도는 사라지지 않습니다. 하나님 앞에 올라갑니다.</p>
+<p>특히 이 장면은 요한계시록 6장 9-11절과 연결해서 읽어야 합니다.</p>
+<p>여섯째 봉인이 아니라 다섯째 봉인을 열었을 때, 요한은 하나님의 말씀과 자신들이 가진 증거 때문에 죽임을 당한 사람들의 혼을 보았습니다. 그들은 하나님께 큰 소리로 부르짖었습니다.</p>
+<p class="say">"거룩하시고 참되신 주권자님, 땅에 거하는 사람들을 심판하시어 우리가 흘린 피의 원한을 갚아 주시기까지 얼마나 더 기다려야 합니까?"</p>
+<p>그들은 자신들의 억울함을 하나님께 호소했습니다.</p>
+<p>세상에서는 그들이 패배한 것처럼 보였을 것입니다. 그들을 죽인 사람들은 여전히 권력을 가지고 있었고, 악은 계속 활동하고 있었습니다.</p>
+<p>그러나 하나님은 그들의 부르짖음을 외면하지 않으셨습니다.</p>
+<p>8장에서는 그 기도들이 금향단에 드려지고, 이어서 제단의 불이 땅에 던져집니다.</p>
+<p>이것은 다섯째 봉인에서 성도들이 기도한 것에 대한 응답이라는 점에서 매우 중요합니다.</p>
+<p>여기에서 우리는 기도의 두 가지 차원을 볼 수 있습니다.</p>
+<p>첫째, 기도는 하나님과의 교통입니다. 하나님께서 우리 안에 거하시고 우리는 그분의 생명을 누리며 그분과 교통합니다.</p>
+<p>둘째, 기도는 하나님의 뜻을 이루는 데 참여하는 것입니다. 하나님께서 원하시는 왕국이 임하고 그분의 대적이 제거되며 그리스도의 통치가 온 땅에 나타나도록 기도하는 것입니다.</p>
+<p>그러므로 성숙한 성도의 기도는 자신의 생활에 필요한 것만을 구하는 데 머물지 않습니다. 하나님의 마음과 뜻을 품고 기도하게 됩니다.</p>
+
+<h3 class="n">4. 향로의 불이 땅에 던져짐 — 기도에 대한 하나님의 응답</h3>
+<span class="ref">요한계시록 8장 5절</span>
+<p class="q">그 천사께서 향로를 가져오시어 제단의 불을 가득히 채우셔서 땅에 던지시니, 천둥과 음성과 번개와 지진이 일어났습니다.</p>
+<p>4절에서는 기도가 하나님 앞으로 올라갔습니다. 그런데 5절에서는 불이 땅으로 내려옵니다.</p>
+<p>이것은 매우 인상적인 대조입니다.</p>
+<p>기도는 땅에서 하늘로 올라가고, 하나님의 심판은 하늘에서 땅으로 내려옵니다.</p>
+<p>성도들의 기도가 올라간 다음 하나님의 심판이 집행되는 것입니다.</p>
+<p>여기서 우리는 기도와 하나님의 행정이 어떻게 연결되는지 볼 수 있습니다.</p>
+<p>이 장면은 하나님께서 성도들의 기도를 들으시고, 그분의 공의로운 심판으로 응답하시는 것을 보여 줍니다. 그러므로 일곱 나팔의 심판은 아무런 이유 없이 발생하는 재앙이 아닙니다. 하나님의 거룩함과 공의를 나타내며, 그분의 왕국을 대적하는 세력에 대한 응답입니다.</p>
+<p>출애굽기를 생각해 보십시오.</p>
+<p>이스라엘 백성은 이집트에서 오랫동안 노예 생활을 했습니다. 그들은 바로의 압제 아래서 고통받았고 하나님께 부르짖었습니다.</p>
+<p>출애굽기 3장 7-8절에서 하나님은 모세에게 이렇게 말씀하셨습니다.</p>
+<p class="q">여호와께서 말씀하셨다. “나는 이집트에 있는 나의 백성이 고통당하는 것을 분명히 보았고, 공사 감독들 때문에 그들이 부르짖는 소리도 들었다. 나는 그들의 슬픔을 안다. 그래서 내가 그들을 이집트 사람들의 손에서 건져 내어, 그들을 그 땅에서 좋고 넓은 땅인 젖과 꿀이 흐르는 땅, 곧 가나안 족속과 헷 족속과 아모리 족속과 브리스 족속과 히위 족속과 여부스 족속이 살고 있는 곳으로 데리고 올라가려고 내려왔다.</p>
+<p>하나님은 그들의 부르짖음을 들으셨습니다. 그리고 이집트에 재앙을 내리셔서 이스라엘 백성을 해방하셨습니다.</p>
+<p>이 사건은 요한계시록 8장의 장면을 이해하는 데 도움을 줍니다.</p>
+<p>하나님은 자신의 백성이 고통당하는 것을 모르시는 분이 아닙니다. 악이 영원히 계속되도록 내버려 두시는 분도 아닙니다.</p>
+<p>하나님께서 정하신 때가 오면 악을 심판하시고 그분의 백성을 구출하십니다.</p>
+<p>천둥과 음성과 번개와 지진은 하나님의 임재와 위엄을 나타내는 장면이기도 합니다. 출애굽기 19장 16절에서도 시내산에 하나님께서 강림하실 때 천둥과 번개와 짙은 구름이 나타났습니다. 요한계시록 4장 5절에서도 보좌로부터 번개와 음성과 천둥이 나옵니다.</p>
+<p>그러므로 8장 5절은 하늘의 보좌에서 하나님의 심판이 시작되는 엄숙한 장면입니다.</p>
+<p>여기서 우리가 놓치지 말아야 할 것은 하나님께서 심판하시는 목적입니다. 악을 제거하심으로 그리스도의 왕국이 나타날 길을 여시는 것입니다.</p>
+<p>성경의 마지막 장면은 불과 심판으로 끝나지 않습니다. 요한계시록 21장에서는 새 하늘과 새 땅이 나타나고, 새 예루살렘이 하나님에게서 하늘에서 내려옵니다. 하나님께서 사람들과 함께 거하시고, 그들은 하나님의 백성이 되며, 하나님께서 친히 그들과 함께 계십니다.</p>
+<p>그러므로 우리는 8장의 심판을 읽으면서 21장의 완성을 함께 바라보아야 합니다.</p>
+</div>
+</section>
+
+<!-- Ⅲ -->
+<section class="band-ember">
+<div class="wrap">
+<h2 class="sec rv"><span class="rn">Ⅲ</span>일곱 나팔 — 하나님의 경륜을 집행함</h2>
+<p class="refline">요한계시록 8장 6-13절</p>
+
+<p>이제 성도들의 기도가 하나님 앞으로 올라갔고, 제단의 불이 땅에 던져졌습니다.</p>
+<p>이어서 일곱 천사가 나팔을 불기 시작합니다.</p>
+<span class="ref">요한계시록 8장 6절</span>
+<p class="q">그때에 일곱 나팔을 가진 일곱 천사들이 나팔을 불 준비를 하였습니다.</p>
+<p>여기서부터 11장 19절까지는 일곱 나팔의 내용이 전개됩니다.</p>
+<p>우리가 먼저 알아야 할 것은 일곱 나팔의 심판이 모두 똑같은 강도로 진행되는 것이 아니라는 사실입니다.</p>
+<p>처음 네 나팔은 주로 땅과 바다와 강과 하늘의 광체에 영향을 줍니다. 반면 다섯째 나팔부터는 사람에게 직접적인 고통이 임하는 화가 나타납니다.</p>
+<p>8장 13절의 독수리는 남은 세 나팔이 이전보다 더 심각한 화를 가져올 것이라고 미리 선포합니다.</p>
+<p>이제 하나씩 살펴보겠습니다.</p>
+
+<h3 class="n">1. 첫째 나팔 — 땅에 대한 심판</h3>
+<span class="ref">요한계시록 8장 7절</span>
+<p class="q">첫째 천사가 나팔을 불자, 피가 섞인 우박과 불이 생겨나서 땅에 쏟아졌습니다. 그래서 땅의 그 삼분의 일이 타 버리고, 나무의 그 삼분의 일도 타 버리고, 모든 푸른 풀도 타 버렸습니다.</p>
+<p>첫째 나팔에서는 피가 섞인 우박과 불이 땅에 쏟아집니다.</p>
+<p>그 결과 땅의 삼분의 일이 타고, 나무의 삼분의 일이 타며, 모든 푸른 풀이 타 버립니다.</p>
+<p>여기에서 중요한 것은 심판의 대상이 땅과 식물이라는 사실입니다.</p>
+<p>창세기 1장에서 하나님은 사람을 창조하시기 전에 땅과 식물을 준비하셨습니다. 사람은 하나님께서 창조하신 땅에서 살아가며 하나님께서 주신 생명을 누리도록 창조되었습니다.</p>
+<p>그러나 인간은 하나님을 떠나면서 하나님께서 주신 창조물을 자신의 욕망을 만족시키는 수단으로 삼았습니다. 하나님께서 주신 것을 누리면서도 그것을 주신 하나님을 잊어버렸습니다.</p>
+<p>첫째 나팔은 땅의 일부와 식물이 심판받는 모습을 보여 줍니다.</p>
+<p>우리는 이 재앙을 단순히 자연환경의 파괴로만 읽을 것이 아니라, 하나님을 대적하는 세상에 임하는 하나님의 심판이라는 큰 맥락에서 보아야 합니다.</p>
+<p>여기서 '삼분의 일'이라는 표현도 주목해야 합니다.</p>
+<p>처음 네 나팔에서는 반복해서 삼분의 일이 타격을 받습니다. 이것은 심판이 실제적이고 엄중하지만, 아직 모든 것이 완전히 파괴된 것은 아니라는 사실을 보여 줍니다.</p>
+<p>다시 말해, 일곱 나팔의 심판은 단계적으로 진행됩니다.</p>
+
+<h3 class="n">2. 둘째 나팔 — 바다에 대한 심판</h3>
+<span class="ref">요한계시록 8장 8-9절</span>
+<p class="q">둘째 천사가 나팔을 불자, 불타는 큰 산과 같은 것이 바다에 던져졌습니다. 그래서 바다의 그 삼분의 일이 피가 되고,<br>바다 가운데 생명을 가진 피조물의 그 삼분의 일이 죽고, 배들의 그 삼분의 일이 부서졌습니다.</p>
+<p>첫째 나팔은 땅에 영향을 주었습니다. 둘째 나팔은 바다에 영향을 줍니다.</p>
+<p>요한은 불타는 큰 산과 같은 것이 바다에 던져지는 것을 봅니다.</p>
+<p>그 결과 바다의 삼분의 일이 피가 되고, 바다 생물의 삼분의 일이 죽으며, 배들의 삼분의 일이 부서집니다.</p>
+<p>여기서 '불타는 큰 산과 같은 것'은 산 그 자체라고 단정하기보다 산과 같은 거대한 것이 바다에 던져졌다는 환상적 표현에 주목해야 합니다.</p>
+<p>성경에서 산은 때때로 큰 왕국이나 권세를 상징합니다.</p>
+<p>예레미야 51장 25절에서는 바빌론을 파괴하는 산으로 묘사합니다. 따라서 이 장면을 해석할 때 큰 산이라는 표현이 거대한 세력이나 권세와 연결될 가능성을 생각해 볼 수 있습니다. 그러나 요한계시록 8장 자체는 이 산이 무엇인지 구체적으로 이름을 밝히지 않으므로 특정 국가나 역사적 사건으로 단정하지 않는 것이 좋습니다.</p>
+<p>바다는 인류의 활동과 교통, 생명이 움직이는 큰 영역으로 볼 수 있습니다. 이곳에 심판이 임하자 생명체가 죽고 배들이 파괴됩니다.</p>
+<p>배는 사람과 물자를 이동시키고 나라와 나라를 연결하는 수단입니다. 그러므로 바다의 심판은 생태계뿐 아니라 인간의 경제와 교통과 생활에도 큰 타격을 가져오는 장면입니다.</p>
+<p>여기서 우리는 하나님께서 창조하신 세계가 얼마나 서로 연결되어 있는지를 생각할 수 있습니다.</p>
+<p>땅의 식물이 파괴되면 사람의 식량이 영향을 받습니다. 바다의 생물이 죽으면 사람의 생계와 식량도 영향을 받습니다. 배들이 파괴되면 사람들의 교역과 이동에도 영향을 받습니다.</p>
+<p>하나님께서 창조하신 세계는 서로 연결되어 있습니다. 그러므로 하나님의 창조물을 대적하는 악한 세상에 심판이 임할 때 그 영향은 여러 영역으로 퍼져 나갑니다.</p>
+<p>둘째 나팔은 인간이 의지하던 세상의 풍요와 경제적 안전도 하나님의 심판 앞에서는 결코 영원한 보장이 될 수 없다는 사실을 보여 줍니다.</p>
+
+<h3 class="n">3. 셋째 나팔 — 강들과 샘물에 대한 심판</h3>
+<span class="ref">요한계시록 8장 10-11절</span>
+<p class="q">셋째 천사가 나팔을 불자, 횃불처럼 타는 큰 별이 하늘에서 떨어져 나와서, 강들의 그 삼분의 일과 샘물들 위에 떨어졌는데,<br>그 별의 이름은 쓴 쑥입니다. 그래서 물의 그 삼분의 일이 쓴 쑥이 되어 쓴맛으로 변하였기 때문에, 그 물로 말미암아 많은 사람이 죽었습니다.</p>
+<p>이번에는 땅과 바다에 이어 강들과 샘물에 심판이 임합니다.</p>
+<p>여기서 특별히 눈여겨볼 단어가 있습니다.</p>
+<p>바로 '쓴 쑥'입니다.</p>
+<p>쓴 쑥은 물을 마실 수 없을 정도로 쓰게 만드는 식물입니다. 성경에서 쓴 쑥은 종종 괴로움과 심판과 쓰라린 결과를 나타내는 표현으로 사용됩니다.</p>
+<p>예레미야서 9장 15절에서 하나님은 백성에게 쓴 쑥을 먹이고 독이 든 물을 마시게 하겠다고 말씀하십니다. 예레미야애가 3장 19절에서도 고난과 괴로움을 쓴 쑥과 쓸개즙에 비유합니다.</p>
+<p>그렇다면 요한계시록 8장의 쓴 쑥은 무엇을 보여 줄까요?</p>
+<p>하나님께서 창조하신 생명을 유지하는 물이 오히려 죽음을 가져오는 것으로 변했습니다.</p>
+<p>물은 생명에 반드시 필요한 것입니다. 사람은 물 없이는 살아갈 수 없습니다. 그런데 그 물이 오염되어 많은 사람이 죽게 됩니다.</p>
+<p>이것은 매우 심각한 심판입니다.</p>
+<p>우리는 여기서 한 가지 영적인 원리도 생각할 수 있습니다.</p>
+<p>사람은 생명을 얻기 위해 여러 가지 것을 추구합니다. 지식과 철학과 세상의 지혜와 종교적인 가르침까지도 추구합니다. 그러나 하나님 자신을 떠난 것들이 사람에게 참된 생명을 줄 수는 없습니다.</p>
+<p>예레미야 2장 13절에서 하나님은 자신의 백성이 두 가지 악을 행했다고 말씀하십니다.</p>
+<p>첫째는 생수의 원천이신 하나님을 버린 것이고, 둘째는 물을 담아 둘 수 없는 새는 저수조들을 판 것입니다.</p>
+<p>이 말씀은 하나님을 떠난 인간의 근본적인 문제를 보여 줍니다.</p>
+<p>생수의 근원이신 하나님을 떠나면 사람은 생명을 얻으려고 애쓰지만 결국 자신을 만족시킬 수 없는 것을 붙잡게 됩니다.</p>
+<p>예를 들어 보겠습니다.</p>
+<p>목이 몹시 마른 사람이 깨끗한 물을 찾고 있습니다. 그런데 그가 마신 물이 오염되어 있다면 갈증이 해결되기는커녕 오히려 병이 들고 생명을 잃을 수도 있습니다.</p>
+<p>이처럼 사람에게 생명을 줄 것처럼 보이는 것이 하나님을 떠나면 오히려 죽음의 원인이 될 수 있습니다.</p>
+<p>물론 쓴 쑥의 직접적인 의미는 본문에 기록된 종말의 심판입니다. </p>
+<p>여기서 중요한 것은 하나님께서 생명을 유지하는 창조물까지 심판하실 만큼 세상의 악을 엄중하게 다루신다는 사실입니다.</p>
+<p>그리고 우리는 이 말씀을 읽으며 참된 생수이신 그리스도를 다시 바라보게 됩니다.</p>
+<p>요한복음 4장 14절에서 누구든지 내가 주는 물을 마시는 사람은 영원히 목마르지 않을 것입니다. 내가 주는 물은 그 사람 안에서 원천이 되어 샘솟아 올라 영원한 생명에 이를 것입니다 라고 말씀하셨습니다.</p>
+<p>요한계시록 22장 1절에는 하나님과 어린양의 보좌에서 흘러나오는 생명수의 강이 나타납니다.</p>
+<p>8장에서 죽음을 가져오는 물과 22장에서 영원한 생명을 공급하는 물을 함께 보십시오.</p>
+<p>성경의 시작부터 끝까지 하나님께서 사람에게 주시려는 것은 결국 그분 자신의 생명입니다.</p>
+
+<h3 class="n">4. 넷째 나팔 — 해와 달과 별들에 대한 심판</h3>
+<span class="ref">요한계시록 8장 12절</span>
+<p class="q">넷째 천사가 나팔을 불자, 해의 그 삼분의 일과 달의 그 삼분의 일과 별들의 그 삼분의 일이 강한 타격을 받았습니다. 그래서 그것들의 그 삼분의 일이 어두워져서, 낮의 그 삼분의 일이 빛을 잃었고 밤도 그러하였습니다.</p>
+<p>첫째 나팔은 땅, 둘째 나팔은 바다, 셋째 나팔은 강과 샘물에 영향을 주었습니다.</p>
+<p>넷째 나팔은 해와 달과 별들에 영향을 줍니다.</p>
+<p>해와 달과 별들은 창세기 1장 14-18절에서 하나님께서 창조하신 광체들입니다. 하나님은 그것들을 낮과 밤을 나누고 계절과 날과 해를 나타내는 표징으로 주셨습니다.</p>
+<p>해는 낮을 비추고 달과 별들은 밤을 비춥니다.</p>
+<p>그런데 넷째 나팔이 울리자 해와 달과 별들의 삼분의 일이 어두워지고 낮과 밤의 빛이 줄어듭니다.</p>
+<p>이것은 단순히 하늘의 광체가 어두워지는 현상만을 의미하지 않습니다. 사람이 의지하던 자연의 질서와 빛의 체계에까지 하나님의 심판이 미친다는 것을 보여 줍니다.</p>
+<p>성경에서 빛은 생명과 계시와 하나님의 임재를 나타내는 중요한 표현입니다.</p>
+<p>창세기 1장 3절에서 하나님께서 말씀하셨다. “빛이 생기라.” 그러자 빛이 생겼다 라고 말씀합니다.</p>
+<p>요한복음 8장 12절에서 “나는 세상의 빛이니, 나를 따르는 사람은 결코 어둠 속에 다니지 않고, 생명의 빛을 얻을 것입니다.” 라고 말씀합니다.</p>
+<p>그러므로 우리는 넷째 나팔을 읽으면서 세상의 빛이 얼마나 제한적이고 불완전한지를 생각하게 됩니다.</p>
+<p>사람은 해와 달과 별을 바라보며 자연의 질서에 의존합니다. 그러나 그것들도 하나님의 창조물이며, 창조주이신 하나님께 종속되어 있습니다.</p>
+<p>사람이 의지하던 모든 것이 흔들릴 때에도 하나님만은 흔들리지 않으십니다.</p>
+<p>히브리서 12장 28절은 우리가 흔들리지 않는 왕국을 받았다고 말씀합니다.</p>
+<p>여기에서 우리는 8장의 처음 네 나팔이 서로 연결되어 있음을 알 수 있습니다.</p>
+
+<h3>처음 네 나팔의 심판 대상</h3>
+<div class="four">
+  <div><h4>첫째 나팔 — 땅</h4><p>땅과 나무와 푸른 풀이 불탑니다.</p><p>창조물의 터전과 식물의 파괴</p></div>
+  <div><h4>둘째 나팔 — 바다</h4><p>바다의 일부가 피가 되고 생물과 배들이 피해를 입습니다.</p><p>바다의 생명과 인간의 교통 체계에 대한 타격</p></div>
+  <div><h4>셋째 나팔 — 강들과 샘물</h4><p>쓴 쑥으로 인해 물이 쓰게 되고 많은 사람이 죽습니다.</p><p>생명을 유지하는 물에 대한 심판</p></div>
+  <div><h4>넷째 나팔 — 해와 달과 별들</h4><p>하늘의 광체들이 어두워지고 낮과 밤의 빛이 줄어듭니다.</p><p>하늘의 광체와 빛의 질서에 대한 심판</p></div>
+</div>
+
+<p>여기서 처음 네 나팔의 공통점은 무엇일까요?</p>
+<p>하나님께서 창조하신 세계의 여러 영역이 심판을 받는다는 것입니다. 땅에서 시작하여 바다와 강과 하늘로 이어집니다.</p>
+<p>그리고 이제 다섯째 나팔부터는 심판의 성격이 더욱 달라집니다. 자연환경에 대한 심판에서 사람에게 직접 고통을 주는 심판으로 넘어갑니다.</p>
+<p>이것이 8장 13절에서 독수리가 세 번이나 '화'를 선포하는 이유입니다.</p>
+
+<h3 class="n">5. 독수리의 선포 — 앞으로 임할 세 가지 화</h3>
+<span class="ref">요한계시록 8장 13절</span>
+<p class="q">또 내가 보고 듣는데, 하늘 한가운데로 날아가는 독수리 한 마리가 큰 소리로 “세 천사가 곧 불어야 할 나팔 소리가 아직도 남아 있으니, 땅에 거하는 사람들에게 화, 화, 화가 닥칩니다!”라고 하였습니다.</p>
+<p>여기서 요한은 앞선 네 천사의 나팔 소리를 들은 다음, 하늘 한가운데로 날아가는 독수리를 봅니다.</p>
+<p>그 독수리는 앞으로 세 천사가 불 나팔에 대해 경고합니다.</p>
+<p>왜 독수리는 세 번이나 '화'라고 외쳤을까요?</p>
+<p>이유는 간단합니다. 처음 네 나팔보다 남은 세 나팔의 심판이 더욱 심각하기 때문입니다.</p>
+<p>처음 네 나팔은 땅과 바다와 강과 하늘의 광체에 심판이 임했습니다. 그런데 다섯째 나팔부터는 사람들에게 직접적인 고통이 임합니다.</p>
+<p>여기서 우리는 하나님의 심판이 점점 더 강한 단계로 진행된다는 것을 볼 수 있습니다.</p>
+<p>세 가지 화는 다음과 같이 연결됩니다.</p>
+<table class="woe">
+  <thead><tr><th>화</th><th>해당 나팔</th><th>성경의 위치</th></tr></thead>
+  <tbody>
+    <tr><td>첫째 화</td><td>다섯째 나팔</td><td>계 9:1-12</td></tr>
+    <tr><td>둘째 화</td><td>여섯째 나팔</td><td>계 9:13-21</td></tr>
+    <tr><td>셋째 화</td><td>일곱째 나팔</td><td>계 11:14-15 이후</td></tr>
+  </tbody>
+</table>
+<p>특히 요한계시록 9장 12절은 첫째 화가 지나갔지만 두 가지 화가 아직 남아 있다고 말씀합니다. 그리고 11장 14절에서는 둘째 화가 지나갔으며 셋째 화가 속히 온다고 말씀합니다.</p>
+<p>이것을 보면 8장 13절은 단순히 독수리가 날아가는 모습을 기록한 것이 아닙니다. 앞으로 펼쳐질 하나님의 심판을 미리 알리는 경고입니다.</p>
+<p>여기서 '땅에 거하는 사람들'이라는 표현도 주의 깊게 보아야 합니다.</p>
+<p>요한계시록에서 땅에 거하는 사람들은 단순히 지구에 살고 있는 모든 사람을 가리키는 표현으로만 사용되지 않습니다. 하나님을 대적하고 세상의 체계에 속하여 살아가는 사람들을 가리키는 문맥으로 자주 등장합니다.</p>
+<p>예를 들어 요한계시록 3장 10절에서는 온 땅에 거하는 사람들을 시험할 시련의 때를 말씀하고, 13장 8절에서는 땅에 거하는 사람들이 짐승에게 경배하는 장면이 나옵니다.</p>
+<p>그러므로 이 표현은 하나님을 떠나 세상의 체계에 속한 채 살아가는 사람들의 상태를 보여 줍니다.</p>
+<p>여기서 우리는 한 가지 질문을 해야 합니다.</p>
+<p>왜 하나님께서는 이렇게 강력한 심판을 행하실까요?</p>
+<p>하나님은 사람을 멸망시키는 것을 기뻐하시는 분이 아닙니다. 베드로후서 3장 9절은 하나님께서 아무도 멸망하지 않고 모두 회개에 이르기를 원하신다고 말씀합니다.</p>
+<p>그러나 하나님의 사랑은 죄와 악을 영원히 허용하는 사랑이 아닙니다. 하나님은 사랑이시지만 동시에 거룩하시고 의로우신 분입니다.</p>
+<p>악이 하나님의 창조물을 계속 파괴하고, 사탄이 사람들을 미혹하며, 하나님을 대적하는 세력이 그분의 왕국을 방해한다면 하나님은 반드시 그것을 심판하셔야 합니다.</p>
+<p>이것은 하나님께서 사람을 향한 사랑을 포기하셨다는 의미가 아닙니다. 오히려 하나님께서 자신의 영원한 목적을 이루시기 위해 악의 근원을 제거하시는 것입니다.</p>
+<p>독수리의 세 번의 경고는 우리에게 다가올 심판의 엄중함을 보여 주며, 동시에 하나님께서 결코 악을 영원히 방치하지 않으신다는 사실을 선포합니다.</p>
+</div>
+</section>
+
+<!-- Ⅳ -->
+<section class="band-indigo">
+<div class="wrap">
+<h2 class="sec rv"><span class="rn">Ⅳ</span>요한계시록 8장의 핵심적인 영적 이상</h2>
+<p class="refline">&nbsp;</p>
+
+<p>이제 8장 전체를 다시 바라보겠습니다.</p>
+<p>우리가 8장을 읽으면서 단지 일곱째 봉인, 금향로, 불타는 땅, 피가 된 바다, 쓴 쑥, 어두워진 해와 달만 기억한다면 이 장의 깊은 의미를 충분히 보았다고 할 수 없습니다.</p>
+<p>이 장에는 하나님께서 자신의 영원한 경륜을 어떻게 이루시는지에 대한 중요한 계시가 담겨 있습니다.</p>
+
+<h3 class="n">1. 하나님의 경륜은 어린양 그리스도에 의해 진행됩니다.</h3>
+<p>요한계시록 5장에서 두루마리를 받으신 분은 어린양이셨습니다.</p>
+<p>8장에서도 일곱째 봉인을 떼시는 분은 어린양이십니다.</p>
+<p>이것은 하나님의 경륜을 이루는 중심이 그리스도라는 사실을 보여 줍니다.</p>
+<p>세상의 역사가 어떻게 진행되든, 하나님께서 계획하신 목적은 그리스도를 통해 이루어집니다.</p>
+<p>에베소서 1장 10절은 때가 찰 때의 경륜을 말씀하면서 하늘에 있는 것들이나 땅에 있는 것들이 다 그리스도 안에서 머리이신 그리스도 아래 통일될 것이라고 말씀합니다.</p>
+<p>그러므로 요한계시록은 그리스도와 관계없이 세상의 마지막을 설명하는 책이 아닙니다.</p>
+<p>그리스도께서 하나님의 경륜의 중심이시며, 모든 역사를 통하여 하나님께서 얻으시려는 분도 그리스도이십니다.</p>
+
+<h3 class="n">2. 성도들의 기도는 하나님의 경륜에 참여하는 길입니다.</h3>
+<p>우리는 8장 3-5절에서 놀라운 사실을 보았습니다.</p>
+<p>성도들의 기도가 하나님 앞으로 올라가고, 그 기도에 대한 응답으로 제단의 불이 땅에 던져졌습니다.</p>
+<p>이 장면은 성도들의 기도가 하나님의 행정과 연결되어 있음을 보여 줍니다.</p>
+<p>이와 관련하여 《요한계시록 라이프 스타디》 메시지 23은 금향로를 가진 다른 천사를 그리스도로 이해하며, 그리스도께서 대제사장으로서 성도들의 기도를 하나님께 드리신다고 설명합니다.</p>
+<p>또한 향은 성도들의 기도에 더해지는 그리스도 자신과 그분의 모든 공로를 의미한다고 설명합니다. </p>
+<p>이것은 매우 중요한 기도의 원리입니다.</p>
+<div class="key"><p>우리의 기도에 그리스도가 더해져야 합니다.</p></div>
+<p>우리는 단지 자신의 필요를 하나님께 말씀드리는 사람으로 머물러서는 안 됩니다. 그리스도의 마음을 알고, 그리스도의 뜻을 품으며, 하나님의 왕국을 위하여 기도하는 사람으로 자라야 합니다.</p>
+<p>에베소서 6장 18절은 항상 영 안에서 기도하라고 말씀합니다.</p>
+<p>교회가 무엇입니까?</p>
+<p>교회는 단지 모여서 예배하고 종교적인 활동을 하는 사람들이 아닙니다. 그리스도의 생명을 받아 한 몸이 된 사람들이며, 하나님의 뜻을 표현하고 그분의 경륜을 위하여 기도하는 사람들입니다.</p>
+<p>그러므로 교회의 기도는 매우 중요합니다.</p>
+<p>교회가 자신의 필요만을 위해 기도하는 데 머물지 않고, 하나님의 뜻과 그리스도의 몸의 건축을 위해 기도할 때 우리는 하나님의 경륜에 더 깊이 참여하게 됩니다.</p>
+
+<h3 class="n">3. 하나님의 심판은 새 예루살렘을 향한 길을 준비합니다.</h3>
+<p>처음 네 나팔에서 우리는 하나님의 창조물에 임하는 심판을 보았습니다.</p>
+<p>땅이 불타고, 바다가 피가 되고, 강물이 쓴 쑥이 되고, 해와 달과 별들이 어두워집니다.</p>
+<p>이것은 단순히 세상의 환경이 무너지는 장면이 아닙니다.</p>
+<p>하나님의 창조물을 파괴하고 그분의 왕국을 대적하는 모든 세력이 심판받는 과정입니다.</p>
+<p>그렇다면 하나님께서 이 모든 일을 행하신 후 얻으시려는 것은 무엇일까요?</p>
+<p>그 답은 요한계시록 21장과 22장에 있습니다.</p>
+<span class="ref">요한계시록 21장 2-3절</span>
+<p>21장 2절은 거룩한 성 새 예루살렘이 하나님에게서 하늘에서 내려오는 것을 보여 줍니다.</p>
+<p>3절은 하나님의 장막이 사람들과 함께 있으며 하나님께서 그들과 함께 거하실 것이라고 선포합니다.</p>
+<p>이것이 성경의 최종적인 결론입니다.</p>
+<p>하나님은 단지 악을 제거하는 것으로 만족하지 않으십니다. 하나님은 자신이 창조하고 구속하고 거듭나게 하신 사람들 안에 거하시며, 그들과 함께 영원히 사시기를 원하십니다.</p>
+<p>요한계시록 22장 1절에는 하나님과 어린양의 보좌에서 생명수의 강이 흘러나옵니다. 22장 2절에는 생명나무가 나타납니다.</p>
+<p>창세기에서 시작된 생명나무의 이야기가 요한계시록에서 완성됩니다.</p>
+<p>창세기에서는 사람이 죄로 인해 생명나무에 나아가는 길을 잃었습니다. 그러나 그리스도의 구속과 생명의 공급을 통하여 하나님은 마침내 새 예루살렘 안에서 사람에게 생명나무를 누리는 길을 열어 주십니다.</p>
+<div class="key"><p>이것이 하나님의 경륜의 완성입니다.</p></div>
+</div>
+</section>
+
+<!-- Ⅴ -->
+<section>
+<div class="wrap">
+<h2 class="sec rv"><span class="rn">Ⅴ</span>요한계시록 8장을 읽는 독자가 반드시 보아야 할 것</h2>
+<p class="refline">&nbsp;</p>
+
+<p>우리가 이 장을 통해 발견해야 할 핵심을 세 가지로 정리해 보겠습니다.</p>
+<p>첫째, 하늘은 조용해도 하나님의 일은 멈추지 않습니다.</p>
+<p>우리의 눈에 세상이 혼란스럽고 하나님의 일이 더디게 진행되는 것처럼 보일 때가 있습니다. 그러나 어린양께서는 봉인을 떼시고 하나님의 경륜을 계속 진행하십니다. 하나님의 시간표에는 지연도 실패도 없습니다.</p>
+<p>둘째, 우리의 기도는 하나님 앞에서 귀중합니다.</p>
+<p>땅에서 드리는 기도가 작고 보잘것없어 보여도 하나님은 그것을 외면하지 않으십니다. 특히 하나님의 뜻을 구하고 그리스도의 몸을 위하여 드리는 기도는 하나님의 경륜에 참여하는 귀중한 기도입니다.</p>
+<p>셋째, 심판의 끝에는 하나님의 왕국과 새 예루살렘이 있습니다.</p>
+<p>우리는 심판의 장면에서 두려움만 보아서는 안 됩니다. 하나님께서 무엇을 제거하시고 무엇을 얻으시려는지를 보아야 합니다. 사탄의 반역과 악한 세력은 끝나지만, 그리스도의 생명과 풍성은 영원히 나타날 것입니다.</p>
+
+<h3>요한계시록 8장의 흐름</h3>
+<ol class="steps">
+  <li><b>일곱째 봉인이 열림 — 하늘의 고요함</b><span>하나님의 경륜이 새로운 단계로 진행됩니다.</span></li>
+  <li><b>금향로와 성도들의 기도</b><span>그리스도께서 대제사장으로서 성도들의 기도를 하나님께 드리십니다.</span></li>
+  <li><b>제단의 불이 땅에 던져짐</b><span>성도들의 기도에 대한 하나님의 응답으로 심판이 시작됩니다.</span></li>
+  <li><b>처음 네 나팔</b><span>땅과 바다와 강과 하늘의 광체가 심판을 받습니다.</span></li>
+  <li><b>독수리의 세 가지 화에 대한 경고</b><span>앞으로 사람에게 임할 더욱 엄중한 심판을 예고합니다.</span></li>
+</ol>
+</div>
+</section>
+
+<!-- 맺는말 -->
+<section class="finale">
+<div class="wrap">
+<h2 class="sec rv"><span class="rn">맺는말</span>우리의 기도는 무엇을 향하고 있습니까?</h2>
+<p class="refline">&nbsp;</p>
+
+<p>요한계시록 8장을 마무리하면서 독자들에게 한 가지 질문을 남기고 싶습니다.</p>
+<p class="ask">우리는 지금 무엇을 위해 기도하고 있습니까?</p>
+<p>우리의 가정과 자녀와 건강과 생활을 위해 기도하는 것은 필요합니다. 그러나 우리의 기도가 거기에만 머물러 있다면 하나님의 마음을 충분히 알지 못한 것일 수 있습니다.</p>
+<p>하나님은 우리에게 단순히 좋은 환경을 주시는 것으로 만족하지 않으십니다.</p>
+<p>하나님은 우리 안에 그리스도를 더 많이 얻기 원하십니다. 그리스도의 생명이 우리 안에서 자라나고, 우리의 생각과 감정과 의지가 그리스도로 적셔지며, 마침내 우리가 그리스도를 표현하는 사람들이 되기를 원하십니다.</p>
+<p>그러한 사람들이 함께 건축되어 그리스도의 몸이 되고, 그 몸이 마침내 새 예루살렘으로 완결되는 것입니다.</p>
+<p>그러므로 우리의 기도도 점점 달라져야 합니다.</p>
+<p>"주님, 제 문제를 해결해 주십시오"라는 기도에서 더 나아가,</p>
+<div class="pray"><p style="margin:0">"주님, 당신의 뜻을 제 안에서 이루어 주십시오. 그리스도의 생명이 제 안에서 더 자라게 하시고, 당신의 교회가 건축되게 하시며, 당신의 왕국이 임하게 하십시오."</p></div>
+<p>이것이 요한계시록 8장에서 우리가 배워야 할 기도의 부담입니다.</p>
+<p>성경은 사람의 행복으로 끝나지 않습니다. 하나님과 사람이 하나 되어 영원히 함께 거하는 것으로 완성됩니다.</p>
+<p>그리고 그 완성의 중심에는 언제나 어린양이신 그리스도가 계십니다.</p>
+
+<h3>다음 장으로 이어지는 말씀</h3>
+<p>요한계시록 9장에서는 8장 13절에서 예고한 첫째 화, 곧 다섯째 나팔이 본격적으로 펼쳐집니다.</p>
+<p>8장에서는 자연계에 대한 심판이 중심이었다면, 9장에서는 사탄과 적그리스도와 관련된 어둠의 세력이 사람들을 직접 괴롭히는 장면이 나타납니다.</p>
+<p>특히 다음 세 가지를 깊이 살펴보아야 합니다.</p>
+<ol class="steps">
+  <li><span>하늘에서 떨어진 별은 누구이며, 무저갱의 열쇠를 받았다는 것은 무엇을 의미하는가?</span></li>
+  <li><span>무저갱에서 올라온 연기와 황충은 무엇을 상징하며, 왜 하나님의 도장을 받지 않은 사람들만 괴롭히는가?</span></li>
+  <li><span>사탄과 적그리스도는 어떤 관계이며, 하나님께서는 왜 그들의 활동을 일정 기간 허용하시는가?</span></li>
+</ol>
+<p>이 질문들을 따라가면 요한계시록 9장에서 사탄의 활동과 하나님의 주권이 어떻게 대조되는지 더욱 분명하게 볼 수 있을 것입니다.</p>
+<p class="note">참고로 이번 8장의 해설은 사용자가 올려 주신 회복역 본문을 기준으로 전개했으며, 《요한계시록 라이프 스타디》 메시지 23의 해설도 함께 참고했습니다. 요한계시록 라이프 스타디 메시지 23 원문 · 요한계시록 라이프 스타디 전체 메시지</p>
+</div>
+</section>
+
+<script>
+(function(){
+  var bar=document.getElementById('bar');
+  function prog(){var h=document.documentElement;var m=h.scrollHeight-h.clientHeight;bar.style.width=(m>0?h.scrollTop/m*100:0)+'%'}
+  addEventListener('scroll',prog,{passive:true});prog();
+
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.15});
+    els.forEach(function(el){io.observe(el)});
+  }else{els.forEach(function(el){el.classList.add('on')})}
+
+  var c=document.getElementById('smoke');
+  if(!c||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var x=c.getContext('2d'),W,H,P=[],dpr=Math.min(devicePixelRatio||1,2);
+  function size(){var r=c.getBoundingClientRect();W=r.width;H=r.height;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0)}
+  size();addEventListener('resize',size);
+  function spawn(){
+    var cx=W/2,by=H-64-34-150*0.45;
+    P.push({x:cx+(Math.random()-.5)*14,y:by,vx:(Math.random()-.5)*.25,vy:-(.35+Math.random()*.4),r:6+Math.random()*8,life:0,max:420+Math.random()*260,ph:Math.random()*6.28});
+  }
+  var vis=true;
+  new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(c);
+  function tick(){
+    if(vis){
+      x.clearRect(0,0,W,H);
+      if(Math.random()<.55)spawn();
+      for(var i=P.length-1;i>=0;i--){
+        var p=P[i];p.life++;p.ph+=.02;p.x+=p.vx+Math.sin(p.ph)*.35;p.y+=p.vy;p.r+=.07;
+        var t=p.life/p.max;if(t>=1){P.splice(i,1);continue}
+        var a=Math.sin(Math.PI*t)*.2;
+        var g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);
+        g.addColorStop(0,'rgba(184,134,30,'+a+')');g.addColorStop(1,'rgba(184,134,30,0)');
+        x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r,0,6.283);x.fill();
+      }
+    }
+    requestAnimationFrame(tick);
+  }
+  tick();
+})();
+</script>
+</body>
+</html>
